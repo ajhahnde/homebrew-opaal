@@ -1,8 +1,8 @@
 class Opaal < Formula
   desc "Operational programming and automation language"
   homepage "https://github.com/ajhahnde/opaal"
-  url "https://github.com/ajhahnde/opaal/releases/download/v1.13.0/opaal-v1.13.0-macos-arm64.tar.gz"
-  sha256 "1c4e6e172c0ec569f951aede13f569fb4855a6d990f734b683d38edb5d452e4c"
+  url "https://github.com/ajhahnde/opaal/releases/download/v1.14.0/opaal-v1.14.0-macos-arm64.tar.gz"
+  sha256 "fe060481462e5fdc5d16a62fc0d383b44ecf6e52de3d8c996f40722488f88979"
   license "MPL-2.0"
 
   on_macos do
@@ -11,12 +11,12 @@ class Opaal < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/ajhahnde/opaal/releases/download/v1.13.0/opaal-v1.13.0-linux-arm64.tar.gz"
-      sha256 "9cec98f1a905f19e3b115ec3b469a1feac97159764029eefe545b3f033b6c4e4"
+      url "https://github.com/ajhahnde/opaal/releases/download/v1.14.0/opaal-v1.14.0-linux-arm64.tar.gz"
+      sha256 "cd625fbb4e753652ea1cbc3df7a8ad6d1a6a8360bba1f1b5c242d294a0ad2ff1"
     end
     on_intel do
-      url "https://github.com/ajhahnde/opaal/releases/download/v1.13.0/opaal-v1.13.0-linux-x86_64.tar.gz"
-      sha256 "295dc781b4bf73814ee40e7af56fb91ab0d3c20223745f1367ffa3f1b9ed8a01"
+      url "https://github.com/ajhahnde/opaal/releases/download/v1.14.0/opaal-v1.14.0-linux-x86_64.tar.gz"
+      sha256 "dfe5d42feb050f4ad0c91595e28e6c9b2c4a04fa72a238dde912a3601d05a22b"
     end
   end
 
